@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.vfilatov"
+       name="vfilatov Kodi Repository"
+       version="1.0.0"
+       provider-name="Val Filatov">
+    <extension point="xbmc.addon.repository" name="vfilatov Kodi Repository">
+        <dir>
+            <info compressed="false">https://vfilatov.github.io/kodi/addons.xml</info>
+            <checksum>https://vfilatov.github.io/kodi/addons.xml.md5</checksum>
+            <datadir zip="true">https://vfilatov.github.io/kodi/</datadir>
+            <hashes>false</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Kodi add-ons by Val Filatov</summary>
+        <description lang="en_GB">Installs and automatically updates Kodi add-ons published at https://vfilatov.github.io/kodi/ (e.g. the Immich add-on).</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+</addons>
