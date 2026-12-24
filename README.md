@@ -30,8 +30,10 @@ in `addons.xml` is higher than the installed one.
 
 Each add-on's own repository has a publish script that drops a new zip into
 `<addon id>/`, runs `python3 tools/update_index.py`, commits and pushes.
-For Immich: in a clone of `vfilatov/immich-kodi` next to this one (`../immich-kodi`),
-commit the change and run `./publish_repo.sh --bump`. It refuses to republish an
-existing version with different content, since Kodi would never pick that up.
+For Immich this is automatic: every push to `main` of `vfilatov/immich-kodi` runs its
+GitHub Action (`.github/workflows/publish.yml`), which bumps the patch version if the
+code changed, commits "Release X.Y.Z" back to `main` and publishes the zip here
+(it pushes with a deploy key of this repository, secret `KODI_REPO_DEPLOY_KEY`).
+By hand, from a clone next to this one (`../immich-kodi`): `./publish_repo.sh --auto`.
 To change the repository add-on, edit `src/repository.vfilatov/`, bump its version
 and run `tools/update_index.py`.
