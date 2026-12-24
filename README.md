@@ -15,7 +15,10 @@ A Kodi add-on repository served by GitHub Pages at **https://vfilatov.github.io/
 3. Add-ons → Install from repository → vfilatov Kodi Repository → pick an add-on
 
 Kodi then installs updates automatically
-(Settings → System → Add-ons → Updates → "Install updates automatically").
+(Settings → System → Add-ons → Updates → "Install updates automatically", the default).
+It checks the repository at startup and about once a day; to get a new version at once:
+Add-ons → … → Check for updates. An update is offered only when the add-on's version
+in `addons.xml` is higher than the installed one.
 
 ## Layout
 
@@ -27,5 +30,8 @@ Kodi then installs updates automatically
 
 Each add-on's own repository has a publish script that drops a new zip into
 `<addon id>/`, runs `python3 tools/update_index.py`, commits and pushes.
+For Immich: in a clone of `vfilatov/immich-kodi` next to this one (`../immich-kodi`),
+commit the change and run `./publish_repo.sh --bump`. It refuses to republish an
+existing version with different content, since Kodi would never pick that up.
 To change the repository add-on, edit `src/repository.vfilatov/`, bump its version
 and run `tools/update_index.py`.
