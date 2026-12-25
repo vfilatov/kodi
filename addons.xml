@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
 <addon id="plugin.video.immich"
-       version="1.0.3"
+       version="1.0.4"
        name="Immich"
        provider-name="Immich">
     <requires>
@@ -18,7 +18,7 @@
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
         </assets>
-        <news>Updated with latest artwork metadata</news>
+        <news>Timeline and videos: months, then a grid of thumbnails labelled YYYY-MM-DD; videos only in months that have them; a month loads with one request. Albums: slideshow, slideshow with music (default music in settings, or per album from the album menu). Photos shown as Immich previews by default.</news>
     </extension>
 </addon>
 
